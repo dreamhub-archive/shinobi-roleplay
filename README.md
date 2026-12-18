@@ -31,4 +31,6 @@ https://archive.atomixentertainment.org/shinobi-roleplay
 
 It opens from `EOTSUPDATE.dme` — EOTS being Era of the Shinobi, the codebase this grew out of. That parent is preserved separately at [`era-of-the-shinobi`](https://github.com/dreamhub-archive/era-of-the-shinobi), and the two share the same `SSO` directory layout.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
