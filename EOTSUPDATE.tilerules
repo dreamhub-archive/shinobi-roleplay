@@ -1,0 +1,2572 @@
+{
+    "sheets": {
+        "allsmiles/newbuildings.dmi": [
+            {
+                "layout": [
+                    "492,493",
+                    "487,488",
+                    "482,483",
+                    "477,478",
+                    "472,473"
+                ],
+                "layoutH": 5,
+                "layoutW": 2,
+                "name": "Set 1",
+                "ready": true,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 3,3",
+                            "tile": 487,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 3,2",
+                            "tile": 482,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 3,1",
+                            "tile": 477,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 3,0",
+                            "tile": 472,
+                            "weight": 1
+                        }
+                    ],
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 488,
+                            "weight": 1
+                        }
+                    ],
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 4,4",
+                            "tile": 493,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 4,3",
+                            "tile": 488,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 4,2",
+                            "tile": 483,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 4,1",
+                            "tile": 478,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 4,0",
+                            "tile": 473,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 472,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 473,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "3 3,4",
+                            "tile": 492,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 493,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "281,306,51",
+                    "-1,356,46",
+                    "-1,351,41",
+                    "-1,-1,36",
+                    "-1,-1,31"
+                ],
+                "layoutH": 5,
+                "layoutW": 3,
+                "name": "Set 2",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111k 0,4",
+                            "tile": 281,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222k 4,3",
+                            "tile": 306,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 4,4",
+                            "tile": 51,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a1 2,3",
+                            "tile": 356,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 4,3",
+                            "tile": 46,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a1 2,2",
+                            "tile": 351,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 4,2",
+                            "tile": 41,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 4,1",
+                            "tile": 36,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 4,0",
+                            "tile": 31,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "21",
+                    "304",
+                    "299",
+                    "7"
+                ],
+                "layoutH": 4,
+                "layoutW": 1,
+                "name": "Set 3",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 0,4",
+                            "tile": 21,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222k 2,3",
+                            "tile": 304,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222k 2,2",
+                            "tile": 299,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 1,1",
+                            "tile": 7,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "16,-1,-1",
+                    "11,368,369",
+                    "6,373,374",
+                    "1,4,-1"
+                ],
+                "layoutH": 4,
+                "layoutW": 3,
+                "name": "Set 4",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a3 4,0",
+                            "tile": 369,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a3 4,1",
+                            "tile": 374,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 0,3",
+                            "tile": 16,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 0,2",
+                            "tile": 11,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a3 3,0",
+                            "tile": 368,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 0,1",
+                            "tile": 6,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a3 3,1",
+                            "tile": 373,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 0,0",
+                            "tile": 1,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111 3,0",
+                            "tile": 4,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "-1,-1,466,-1",
+                    "458,459,460,461",
+                    "274,454,455,456",
+                    "-1,84,85,451",
+                    "-1,-1,30,446"
+                ],
+                "layoutH": 5,
+                "layoutW": 4,
+                "name": "Set 5",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 3,4",
+                            "tile": 466,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 0,3",
+                            "tile": 458,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 1,3",
+                            "tile": 459,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 2,3",
+                            "tile": 460,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 3,3",
+                            "tile": 461,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111k 3,2",
+                            "tile": 274,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 1,2",
+                            "tile": 454,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 2,2",
+                            "tile": 455,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 3,2",
+                            "tile": 456,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a11 0,1",
+                            "tile": 84,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a11 1,1",
+                            "tile": 85,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 3,1",
+                            "tile": 451,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 3,0",
+                            "tile": 30,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 3,0",
+                            "tile": 446,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "110,111",
+                    "105,106"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 6",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a22 0,1",
+                            "tile": 110,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a22 0,0",
+                            "tile": 105,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a22 1,1",
+                            "tile": 111,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a22 1,0",
+                            "tile": 106,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "437,441",
+                    "432,435"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 7",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 0,4",
+                            "tile": 437,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 0,3",
+                            "tile": 432,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 4,4",
+                            "tile": 441,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 3,3",
+                            "tile": 435,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "427,430",
+                    "422,425",
+                    "417,421"
+                ],
+                "layoutH": 3,
+                "layoutW": 2,
+                "name": "Set 8",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 0,2",
+                            "tile": 427,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 3,2",
+                            "tile": 430,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 0,1",
+                            "tile": 422,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 3,1",
+                            "tile": 425,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 0,0",
+                            "tile": 417,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1 4,0",
+                            "tile": 421,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "162,163",
+                    "157,158"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 9",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a44 0,1",
+                            "tile": 162,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a44 1,1",
+                            "tile": 163,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a44 0,0",
+                            "tile": 157,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a44 1,0",
+                            "tile": 158,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "136,137",
+                    "131,132"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 10",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a33 0,1",
+                            "tile": 136,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a33 0,0",
+                            "tile": 131,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a33 1,1",
+                            "tile": 137,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a33 1,0",
+                            "tile": 132,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "453",
+                    "448",
+                    "443"
+                ],
+                "layoutH": 3,
+                "layoutW": 1,
+                "name": "Set 11",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 0,2",
+                            "tile": 453,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 0,1",
+                            "tile": 448,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2 0,0",
+                            "tile": 443,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "278",
+                    "38"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 12",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "111k 2,3",
+                            "tile": 278,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "222 1,2",
+                            "tile": 38,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            }
+        ],
+        "icons/hdtexture/inside.dmi": [
+            {
+                "layout": [
+                    "4,1,5",
+                    "2,0,3"
+                ],
+                "layoutH": 2,
+                "layoutW": 3,
+                "name": "Set 1",
+                "ready": true,
+                "roles": {
+                    "border-bottom": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1bot",
+                            "tile": 0,
+                            "weight": 1
+                        }
+                    ],
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1mid",
+                            "tile": 1,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1bot1",
+                            "tile": 2,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1bot2",
+                            "tile": 3,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1mid1",
+                            "tile": 4,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1mid2",
+                            "tile": 5,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            }
+        ],
+        "icons/hdtexture/insideapps.dmi": [
+            {
+                "layout": [
+                    "16,17"
+                ],
+                "layoutH": 1,
+                "layoutW": 2,
+                "name": "Set 1",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "s2",
+                            "tile": 17,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "s1",
+                            "tile": 16,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "20,27"
+                ],
+                "layoutH": 1,
+                "layoutW": 2,
+                "name": "Set 2",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "smid",
+                            "tile": 20,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a3",
+                            "tile": 27,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "19,18",
+                    "68,69",
+                    "70,71"
+                ],
+                "layoutH": 3,
+                "layoutW": 2,
+                "name": "Set 3",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "sa1",
+                            "tile": 18,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "smid1c",
+                            "tile": 69,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "s2c",
+                            "tile": 71,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "sa2",
+                            "tile": 19,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "smid2c",
+                            "tile": 68,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "s1c",
+                            "tile": 70,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "36,38,37",
+                    "39,41,40"
+                ],
+                "layoutH": 2,
+                "layoutW": 3,
+                "name": "Set 4",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "c1",
+                            "tile": 36,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "c3",
+                            "tile": 38,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "c2",
+                            "tile": 37,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "cc1",
+                            "tile": 39,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "cc3",
+                            "tile": 41,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "cc2",
+                            "tile": 40,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "26,25"
+                ],
+                "layoutH": 1,
+                "layoutW": 2,
+                "name": "Set 5",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a2",
+                            "tile": 26,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a1",
+                            "tile": 25,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "119",
+                    "118"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 6",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "scouc2a",
+                            "tile": 119,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "scouc1a",
+                            "tile": 118,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "113",
+                    "112"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 7",
+                "ready": true,
+                "roles": {
+                    "bottom-end": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 112,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "scouc2",
+                            "tile": 113,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "scouc1",
+                            "tile": 112,
+                            "weight": 1
+                        }
+                    ],
+                    "top-end": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 113,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "vertical"
+            },
+            {
+                "layout": [
+                    "99,103,101",
+                    "100,104,102"
+                ],
+                "layoutH": 2,
+                "layoutW": 3,
+                "name": "Set 8",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "couc1",
+                            "tile": 99,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "couc5",
+                            "tile": 103,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "couc3",
+                            "tile": 101,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "couc2",
+                            "tile": 100,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "couc6",
+                            "tile": 104,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "couc4",
+                            "tile": 102,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "1",
+                    "0"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 9",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "fridge1",
+                            "tile": 1,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "fridge",
+                            "tile": 0,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "43,44",
+                    "42,45"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 10",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "stove",
+                            "tile": 43,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w4",
+                            "tile": 44,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "stove1",
+                            "tile": 42,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w2",
+                            "tile": 45,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "96,98,97",
+                    "93,95,94"
+                ],
+                "layoutH": 2,
+                "layoutW": 3,
+                "name": "Set 11",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "tv4",
+                            "tile": 96,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "tv1",
+                            "tile": 93,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "tv6",
+                            "tile": 98,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "tv5",
+                            "tile": 97,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "tv3",
+                            "tile": 95,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "tv2",
+                            "tile": 94,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "82",
+                    "81"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 12",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "art2",
+                            "tile": 82,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "art1",
+                            "tile": 81,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "84",
+                    "83"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 13",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "art21",
+                            "tile": 84,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "art11",
+                            "tile": 83,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "14,15",
+                    "12,13"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 14",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "box6c",
+                            "tile": 14,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "box6d",
+                            "tile": 15,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "box6a",
+                            "tile": 12,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "box6b",
+                            "tile": 13,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "74,73,72"
+                ],
+                "layoutH": 1,
+                "layoutW": 3,
+                "name": "Set 15",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2222",
+                            "tile": 74,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2223",
+                            "tile": 73,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "2221",
+                            "tile": 72,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "9",
+                    "8"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 16",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "box4b",
+                            "tile": 9,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "box4a",
+                            "tile": 8,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "34,35"
+                ],
+                "layoutH": 1,
+                "layoutW": 2,
+                "name": "Set 17",
+                "ready": false,
+                "roles": {
+                    "border-bottom": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "smid3a",
+                            "tile": 35,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a10",
+                            "tile": 34,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            }
+        ],
+        "icons/hdtexture/insidehospital.dmi": [
+            {
+                "layout": [
+                    "55,54",
+                    "58,60",
+                    "57,59"
+                ],
+                "layoutH": 3,
+                "layoutW": 2,
+                "name": "Set 1",
+                "ready": true,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "0,1",
+                            "tile": 58,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "0,0",
+                            "tile": 57,
+                            "weight": 1
+                        }
+                    ],
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 60,
+                            "weight": 1
+                        }
+                    ],
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "sa1",
+                            "tile": 54,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "13",
+                            "tile": 60,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "12",
+                            "tile": 59,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 57,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 59,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "sa2",
+                            "tile": 55,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 54,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "17,16",
+                    "19,18"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 2",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q1sr",
+                            "tile": 16,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q3sr",
+                            "tile": 18,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q2sr",
+                            "tile": 17,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q4sr",
+                            "tile": 19,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "25,24",
+                    "27,26"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 3",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q1sg",
+                            "tile": 24,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q3sg",
+                            "tile": 26,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q2sg",
+                            "tile": 25,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q4sg",
+                            "tile": 27,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "36,32",
+                    "33,37"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 4",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "op3",
+                            "tile": 36,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "op6",
+                            "tile": 33,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "op5",
+                            "tile": 32,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "op4",
+                            "tile": 37,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "34",
+                    "35"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 5",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "op1",
+                            "tile": 34,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "op2",
+                            "tile": 35,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "63,64",
+                    "61,62"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 6",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t3",
+                            "tile": 63,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t1",
+                            "tile": 61,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t4",
+                            "tile": 64,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t2",
+                            "tile": 62,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "65,66"
+                ],
+                "layoutH": 1,
+                "layoutW": 2,
+                "name": "Set 7",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t5",
+                            "tile": 65,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t6",
+                            "tile": 66,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "13,12",
+                    "15,14"
+                ],
+                "layoutH": 2,
+                "layoutW": 2,
+                "name": "Set 8",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q2sb",
+                            "tile": 13,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q4sb",
+                            "tile": 15,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q1sb",
+                            "tile": 12,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q3sb",
+                            "tile": 14,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "3",
+                    "4"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 9",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "g1",
+                            "tile": 3,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "g2",
+                            "tile": 4,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "6",
+                    "7"
+                ],
+                "layoutH": 2,
+                "layoutW": 1,
+                "name": "Set 10",
+                "ready": false,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "back1",
+                            "tile": 6,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "back2",
+                            "tile": 7,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            }
+        ],
+        "icons/hdtexture/insidemisc.dmi": [
+            {
+                "layout": [
+                    "14,16,15"
+                ],
+                "layoutH": 1,
+                "layoutW": 3,
+                "name": "Set 1",
+                "ready": true,
+                "roles": {
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t3",
+                            "tile": 16,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t2",
+                            "tile": 15,
+                            "weight": 1
+                        }
+                    ],
+                    "h-middle": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 16,
+                            "weight": 1
+                        }
+                    ],
+                    "left-end": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 14,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t1",
+                            "tile": 14,
+                            "weight": 1
+                        }
+                    ],
+                    "right-end": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 15,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "horizontal"
+            },
+            {
+                "layout": [
+                    "3,-1",
+                    "1,0",
+                    "2,67"
+                ],
+                "layoutH": 3,
+                "layoutW": 2,
+                "name": "Set 2",
+                "ready": false,
+                "roles": {
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "mid3",
+                            "tile": 3,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "mid1",
+                            "tile": 1,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "mid",
+                            "tile": 0,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "mid2",
+                            "tile": 2,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "q1213",
+                            "tile": 67,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "46,48,47"
+                ],
+                "layoutH": 1,
+                "layoutW": 3,
+                "name": "Set 3",
+                "ready": true,
+                "roles": {
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a111",
+                            "tile": 46,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a113",
+                            "tile": 48,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "a112",
+                            "tile": 47,
+                            "weight": 1
+                        }
+                    ],
+                    "h-middle": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 48,
+                            "weight": 1
+                        }
+                    ],
+                    "left-end": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 46,
+                            "weight": 1
+                        }
+                    ],
+                    "right-end": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 47,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "horizontal"
+            },
+            {
+                "layout": [
+                    "8,10,9",
+                    "12,13,11",
+                    "7,5,6"
+                ],
+                "layoutH": 3,
+                "layoutW": 3,
+                "name": "Set 4",
+                "ready": true,
+                "roles": {
+                    "border-bottom": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 5,
+                            "weight": 1
+                        }
+                    ],
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 12,
+                            "weight": 1
+                        }
+                    ],
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 11,
+                            "weight": 1
+                        }
+                    ],
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 10,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 13,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 7,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 6,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 8,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 9,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "45",
+                    "44",
+                    "43"
+                ],
+                "layoutH": 3,
+                "layoutW": 1,
+                "name": "Set 5",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "b22",
+                            "tile": 45,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "b33",
+                            "tile": 44,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "b11",
+                            "tile": 43,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "18,17,19",
+                    "49,51,50"
+                ],
+                "layoutH": 2,
+                "layoutW": 3,
+                "name": "Set 6",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t6",
+                            "tile": 19,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "aw2",
+                            "tile": 50,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t5",
+                            "tile": 18,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "t4",
+                            "tile": 17,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "aw1",
+                            "tile": 49,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "aw3",
+                            "tile": 51,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "22,23,25",
+                    "20,21,24"
+                ],
+                "layoutH": 2,
+                "layoutW": 3,
+                "name": "Set 7",
+                "ready": true,
+                "roles": {
+                    "border-bottom": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 21,
+                            "weight": 1
+                        }
+                    ],
+                    "border-top": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 23,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 20,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-bottom-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 24,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 22,
+                            "weight": 1
+                        }
+                    ],
+                    "outer-top-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "",
+                            "tile": 25,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "76",
+                    "71",
+                    "73",
+                    "77"
+                ],
+                "layoutH": 4,
+                "layoutW": 1,
+                "name": "Set 8",
+                "ready": false,
+                "roles": {
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "ww6ewrtw2",
+                            "tile": 76,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "15216457584",
+                            "tile": 71,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "124151",
+                            "tile": 73,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "321",
+                            "tile": 77,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "62,-1,-1",
+                    "56,75,66",
+                    "-1,79,59",
+                    "-1,74,-1",
+                    "-1,78,-1"
+                ],
+                "layoutH": 5,
+                "layoutW": 3,
+                "name": "Set 9",
+                "ready": false,
+                "roles": {
+                    "border-bottom": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "1412",
+                            "tile": 78,
+                            "weight": 1
+                        }
+                    ],
+                    "border-left": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w9",
+                            "tile": 62,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w3",
+                            "tile": 56,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "ww124",
+                            "tile": 75,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "ww6",
+                            "tile": 66,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "56",
+                            "tile": 79,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w6",
+                            "tile": 59,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "afdshgdat432",
+                            "tile": 74,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            },
+            {
+                "layout": [
+                    "-1,-1,61",
+                    "65,57,60",
+                    "54,55,-1"
+                ],
+                "layoutH": 3,
+                "layoutW": 3,
+                "name": "Set 10",
+                "ready": false,
+                "roles": {
+                    "border-right": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w8",
+                            "tile": 61,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w7",
+                            "tile": 60,
+                            "weight": 1
+                        }
+                    ],
+                    "fill": [
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "ww1",
+                            "tile": 65,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w4",
+                            "tile": 57,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w1",
+                            "tile": 54,
+                            "weight": 1
+                        },
+                        {
+                            "dir": 0,
+                            "frame": 0,
+                            "state": "w2",
+                            "tile": 55,
+                            "weight": 1
+                        }
+                    ]
+                },
+                "shape": "rectangle"
+            }
+        ]
+    },
+    "version": 1
+}

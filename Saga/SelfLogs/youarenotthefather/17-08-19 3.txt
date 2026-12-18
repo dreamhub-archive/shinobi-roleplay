@@ -1,0 +1,32 @@
+<br><font size=-3><font color = white><font color=#009966><a href=?src=[0x3000018];action=name;character=d9347e3ea2cfac857a56c43f358e21e68c83b38f15582960b53e4d574c68309e style = "text-decoration: none; color: #009966;">Atomiiii</a> Puppet Requirements
+
+Puppet Initiate: 10pp, D- Con & E grade Stamina
+
+Puppet Practitioner: 15pp, D+ Con, D- Stamina
+
+Puppet Expert: 20pp, C+ Con, D stamina
+
+Puppet Master:  25pp, B+ Con, C stamina
+
+Human Controller: 10pp, Puppet Initiate, D Control, E+ Stamina
+
+Puppet Defender: 10pp, Puppet Practitioner, D+ Con, D- Stamina
+
+Human Puppet: 15pp, Puppet Expert, C+ Control, D Stamina
+
+Marionette: 20 or 30pp, Puppet Master, B+ Con, C Stamina</font></font></font>
+<br><font size=-3><font color = white><font color=#009966><a href=?src=[0x3000018];action=name;character=d9347e3ea2cfac857a56c43f358e21e68c83b38f15582960b53e4d574c68309e style = "text-decoration: none; color: #009966;">Atomiiii</a> Yotsuki Clan: Yotsuki, E Control, Free
+
+Heart of Lighting: 10pp, Yotsuki Clan,  D- Control, E Stamina
+
+Electrical Discharge: 10pp, Yotsuki Clan, D + Control, E+ Stamina
+
+Call of the Storm: Heart of Lightning, 10pp, C- Control, D Stamina
+
+Immense Aura: 15pp, Shattered Dreams, C Control, D+ Stamina
+
+Shattered Dreams: Call of the Storm, 10pp, C+ Control, C- Stamina
+
+Flash of Light: 10pp, Immense Aura, B- Control, C Stamina
+
+Relentless Strike: 25pp, Flash of Light, B+ Control,  B- Stamina</font></font></font>

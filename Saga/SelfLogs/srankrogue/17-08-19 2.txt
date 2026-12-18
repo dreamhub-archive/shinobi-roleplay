@@ -1,0 +1,51 @@
+<br><font size=-3><font color = white><font color=#009966>Atomi Puppet Requirements
+
+Puppet Initiate: 10pp, D- Con & E grade Stamina
+
+Puppet Practitioner: 15pp, D+ Con, D- Stamina
+
+Puppet Expert: 20pp, C+ Con, D stamina
+
+Puppet Master:  25pp, B+ Con, C stamina
+
+Human Controller: 10pp, Puppet Initiate, D Control, E+ Stamina
+
+Puppet Defender: 10pp, Puppet Practitioner, D+ Con, D- Stamina
+
+Human Puppet: 15pp, Puppet Expert, C+ Control, D Stamina
+
+Marionette: 20 or 30pp, Puppet Master, B+ Con, C Stamina</font></font></font>
+<br><font size=-3><font color = white><font color=#009966>Atomi Yotsuki Clan: Yotsuki, E Control, Free
+
+Heart of Lighting: 10pp, Yotsuki Clan,  D- Control, E Stamina
+
+Electrical Discharge: 10pp, Yotsuki Clan, D + Control, E+ Stamina
+
+Call of the Storm: Heart of Lightning, 10pp, C- Control, D Stamina
+
+Immense Aura: 15pp, Shattered Dreams, C Control, D+ Stamina
+
+Shattered Dreams: Call of the Storm, 10pp, C+ Control, C- Stamina
+
+Flash of Light: 10pp, Immense Aura, B- Control, C Stamina
+
+Relentless Strike: 25pp, Flash of Light, B+ Control,  B- Stamina</font></font></font>
+<br><font size=-3><font color = white><font color=#009966>Atomi Nara Clan: Nara, E Control, Free
+
+Great Shadow: 10 PP (Nara Clan, D+ Control, D- Stamina)
+
+Shadow Split: 10 PP (Nara Clan, C- Control, D+ Stamina)
+
+Enhanced Shadow Manipulation: 10 PP (Nara Clan, C- Control, D+ Stamina)
+
+Shadow Grip: 15 PP (Enhanced Shadow Manipulation, C Control, C- Stamina)
+
+Shadow Meditation: 15 PP (Great Shadow, Shadow Grip, C+ Control, C- Stamina)
+
+Shadow Sage: 15 PP (Great Shadow, Shadow Meditation, B- Control, C Stamina)
+
+Master of Shadows: 25 PP (Shadow Sage, A- Control, B Stamina)</font></font></font>
+<br><font size=-3><b><span style="color:#009966">Atomi says:</b><span style="color:#009966"><font color = white> 0</font></font></font></span></span>
+<br><font size=-3><b><span style="color:#009966">Atomi says:</b><span style="color:#009966"><font color = white> .</font></font></font></span></span>
+<br><font size=-3><b><span style="color:#009966">Atomi says:</b><span style="color:#009966"><font color = white> .</font></font></font></span></span>
+<br><font size=-3><b><span style="color:#009966">Atomi says:</b><span style="color:#009966"><font color = white> .</font></font></font></span></span>
