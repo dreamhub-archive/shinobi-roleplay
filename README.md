@@ -22,7 +22,7 @@ The world runs under the name **Ninja Roleplay**, not the folder name it was arc
 | **Contents** | 318 source files · 52 maps · 1861 icon sheets · 4 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/shinobi-roleplay
+https://atomixentertainment.org/shinobi-roleplay
 
 > **1989 chat log files held back.** This project was archived with
 > its server's own player conversation logs. Those are other people's
